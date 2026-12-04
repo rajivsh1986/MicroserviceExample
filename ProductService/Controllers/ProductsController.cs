@@ -17,7 +17,7 @@ namespace ProductService.Controllers
 
         // GET api/products
         [HttpGet]
-        public ActionResult<IEnumerable<Product>> Get()
+        public ActionResult Get()
         {
             return Ok(_context.Products.ToList());
         }
